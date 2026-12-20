@@ -174,8 +174,7 @@ agy-agents/
 
 ## 🎯 LLM Instructions When Operating in This Repo
 
-1. **Do Not Re-scan the Codebase:** This document provides the complete architecture and entrypoints.
+1. **Use This Document as a Starting Map:** Verify runtime and current-state claims against the live code, configuration, endpoints, and tests before relying on them.
 2. **For Deep Research:** Use `prepare_research_prompt` to generate prompt files, or run via `start_research` (MCP) / `nohup uv run agy-research <stem> &` (CLI).
 3. **For Code Refactoring:** Use `refactor_code` (MCP) or `uv run agy-refactor <file>` (CLI).
 4. **For Gateway Diagnostics:** Check LiteRouter health via `check_gateway_health` or probe `http://literouter.lan:7766/health`.
-5. **Git Rules:** Local-only by default; never run git push without explicit user instruction.
