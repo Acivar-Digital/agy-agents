@@ -54,4 +54,4 @@ uv run agy-refactor path/to/script.py --inplace
 5. **Git & Security Invariants**:
    - Never commit API keys or auth tokens.
    - Runtime cache directories (`.jobs/`, `.omp/`, `reports/`) are strictly gitignored.
-   - Local-only by default: do not run `git commit` or `git push` without explicit user instruction.
+   - Follow global Option B closeout after verification gates pass: update `CHANGELOG.md` (if present), repo skill(s) / `bdx` memories if changed, stage **owned paths only** (never `git add -A`, never secrets), commit, and `git push`. Never run `git pull --rebase`, `--amend`, `--force`, or `git stash` without explicit instruction.
